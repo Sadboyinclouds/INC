@@ -1,0 +1,19 @@
+{
+  "name": "farm2fork-phase2-test-suite",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Phase 2 automated enterprise integration/system testing suite for AgNet, CIS, and ODS.",
+  "main": "src/index.js",
+  "scripts": {
+    "phase2:list": "node src/index.js --list",
+    "phase2:verify-live": "node src/index.js verify-live",
+    "phase2:agnet-cis": "node src/index.js agnet-cis --cases=120 --dry-run",
+    "phase2:cis-ods": "node src/index.js cis-ods --cases=40 --dry-run",
+    "phase2:full-network": "node src/index.js full-network --cases=20 --dry-run",
+    "phase2:smoke": "node src/index.js agnet-cis --cases=3 --dry-run",
+    "phase2:live-smoke": "node src/index.js agnet-cis --cases=3 --live"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
