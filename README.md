@@ -123,8 +123,11 @@ Environment variables supported by the CLI:
 - `CIS_API_KEY`
 - `ODS_API_KEY`
 - `REQUEST_TIMEOUT_MS`
+- `TEST_CASE_DELAY_MS`
 
 If no live mode flag is given, the raw CLI defaults to synthetic responses unless `PHASE2_DRY_RUN` is overridden in the shell or local `.env` file.
+
+`TEST_CASE_DELAY_MS` can be set to slow down live runs when the hosted systems are behaving inconsistently.
 
 You can also create a local `.env` file from `.env.example` and place the Section 1 keys there. The Node runner will load it automatically.
 
@@ -155,5 +158,6 @@ That separation keeps AgNet central, keeps ODS independent, and still allows a f
 - [Phase 2 AI Prompt Log](docs/phase2_ai_prompts.md)
 - [Phase 2 Rubric Checklist](docs/phase2_checklist.md)
 - [Phase 2 Demo Runbook](docs/phase2_demo_runbook.md)
+- [Phase 2 Professor Review Package](docs/phase2_professor_review_package.md)
 - [Phase 1 Investigation](docs/investigation.md)
 - [Phase 1 AI Prompt Log](docs/ai_prompts.md)

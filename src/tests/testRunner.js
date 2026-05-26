@@ -24,6 +24,7 @@ class TestRunner {
       config: {
         dryRun: this.config.dryRun,
         requestTimeoutMs: this.config.requestTimeoutMs,
+        caseDelayMs: this.config.caseDelayMs,
         agnetBaseUrl: this.config.agnetBaseUrl,
         cisBaseUrl: this.config.cisBaseUrl,
         odsBaseUrl: this.config.odsBaseUrl,
@@ -38,6 +39,7 @@ class TestRunner {
       caseCount,
       fixture: this.config.fixture,
       dryRun: this.config.dryRun,
+      caseDelayMs: this.config.caseDelayMs || 0,
     };
 
     const preflightSteps = await this.workflow.runPreflight(runContext);
@@ -116,6 +118,10 @@ class TestRunner {
         failedCaseCount += 1;
       } else {
         skippedCaseCount += 1;
+      }
+
+      if (this.config.caseDelayMs > 0) {
+        await new Promise((resolve) => setTimeout(resolve, this.config.caseDelayMs));
       }
     }
 

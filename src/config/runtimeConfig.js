@@ -88,6 +88,7 @@ function loadRuntimeConfig(options = {}) {
     repoRoot,
     dryRun,
     requestTimeoutMs: parsePositiveInteger(process.env.REQUEST_TIMEOUT_MS, 30000),
+    caseDelayMs: parsePositiveInteger(process.env.TEST_CASE_DELAY_MS, 0),
     databaseFilePath,
     logsDirectoryPath: options.logsDirectoryPath || path.join(repoRoot, "logs"),
     reportsDirectoryPath: options.reportsDirectoryPath || path.join(repoRoot, "reports"),
