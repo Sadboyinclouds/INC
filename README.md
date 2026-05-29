@@ -152,6 +152,8 @@ The project looks like a real enterprise test harness because it separates:
 
 That separation keeps AgNet central, keeps ODS independent, and still allows a full-network bonus run when needed.
 
+The project also includes a lightweight Phase 3 browser dashboard launched with `npm run phase3:ui`, which gives the TA a simple browser entry point for launching runs and viewing recent results at `http://127.0.0.1:5050`.
+
 ## Phase 2 Documentation
 
 - [Phase 2 Architecture](docs/phase2_architecture.md)
@@ -159,5 +161,6 @@ That separation keeps AgNet central, keeps ODS independent, and still allows a f
 - [Phase 2 Rubric Checklist](docs/phase2_checklist.md)
 - [Phase 2 Demo Runbook](docs/phase2_demo_runbook.md)
 - [Phase 2 Professor Review Package](docs/phase2_professor_review_package.md)
+- [Phase 3 Status Report](docs/phase3_status_report.md)
 - [Phase 1 Investigation](docs/investigation.md)
 - [Phase 1 AI Prompt Log](docs/ai_prompts.md)

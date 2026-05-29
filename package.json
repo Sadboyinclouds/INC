@@ -11,7 +11,8 @@
     "phase2:cis-ods": "node src/index.js cis-ods --cases=40 --dry-run",
     "phase2:full-network": "node src/index.js full-network --cases=20 --dry-run",
     "phase2:smoke": "node src/index.js agnet-cis --cases=3 --dry-run",
-    "phase2:live-smoke": "node src/index.js agnet-cis --cases=3 --live"
+    "phase2:live-smoke": "node src/index.js agnet-cis --cases=3 --live",
+    "phase3:ui": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\\start_phase3_ui.ps1"
   },
   "engines": {
     "node": ">=22.0.0"
