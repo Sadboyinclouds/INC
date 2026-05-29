@@ -1,8 +1,35 @@
-# Farm2Fork Phase 2 Automated Integration Test Suite
+# Farm2Fork Integration Test Suite
 
-This repository is a terminal-first enterprise integration/system testing tool for the Farm2Fork environment. It is designed to exercise the live systems as a coordinated workflow harness rather than as isolated endpoint tests.
+This repository contains the Phase 2 terminal-first integration harness plus a Phase 3 browser dashboard for the Farm2Fork environment.
+
+Phase 2 focuses on exercising the live systems as a coordinated workflow harness rather than as isolated endpoint tests.
+
+Phase 3 adds a lightweight browser entry point so a reviewer can launch runs, reset the dashboard, and inspect recent results without using the terminal directly.
 
 The professor-approved primary workflow is `AgNet -> CIS`. ODS stays separate unless you run the bonus workflows.
+
+## Phase 3 Review
+
+If you are reviewing Phase 3 locally, use this branch and launch path:
+
+1. `git checkout phase3-review`
+2. `npm install`
+3. `npm run phase3:ui`
+4. Open `http://127.0.0.1:5050`
+
+What Phase 3 shows:
+
+- a workflow selector
+- a case-count control
+- dry-run and live mode selection
+- a launch button
+- a dashboard reset button
+- a recent reports table
+- a live output panel
+
+The browser UI is a thin wrapper around the existing Phase 2 CLI runner. It does not replace the test engine.
+
+For a short reviewer-oriented walkthrough, see [docs/phase3_review_guide.md](docs/phase3_review_guide.md) and [docs/phase3_status_report.md](docs/phase3_status_report.md).
 
 ## Architecture
 
@@ -154,13 +181,15 @@ That separation keeps AgNet central, keeps ODS independent, and still allows a f
 
 The project also includes a lightweight Phase 3 browser dashboard launched with `npm run phase3:ui`, which gives the TA a simple browser entry point for launching runs and viewing recent results at `http://127.0.0.1:5050`.
 
-## Phase 2 Documentation
+## Documentation
 
 - [Phase 2 Architecture](docs/phase2_architecture.md)
 - [Phase 2 AI Prompt Log](docs/phase2_ai_prompts.md)
 - [Phase 2 Rubric Checklist](docs/phase2_checklist.md)
 - [Phase 2 Demo Runbook](docs/phase2_demo_runbook.md)
 - [Phase 2 Professor Review Package](docs/phase2_professor_review_package.md)
+- [Phase 2 Final Status Report](docs/phase2_final_status_report.md)
+- [Phase 3 Review Guide](docs/phase3_review_guide.md)
 - [Phase 3 Status Report](docs/phase3_status_report.md)
 - [Phase 1 Investigation](docs/investigation.md)
 - [Phase 1 AI Prompt Log](docs/ai_prompts.md)

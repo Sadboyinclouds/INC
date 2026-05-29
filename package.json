@@ -2,7 +2,7 @@
   "name": "farm2fork-phase2-test-suite",
   "version": "2.0.0",
   "private": true,
-  "description": "Phase 2 automated enterprise integration/system testing suite for AgNet, CIS, and ODS.",
+  "description": "Phase 2 automated integration test suite with a Phase 3 browser dashboard for AgNet, CIS, and ODS.",
   "main": "src/index.js",
   "scripts": {
     "phase2:list": "node src/index.js --list",
